@@ -1,0 +1,9 @@
+game: fallout4
+fail_on_warning: true
+fail_on_info: false
+cache_ast: true
+include:
+  - "Scripts/Source/**/*.psc"
+exclude:
+  - "**/Base/**"
+  - "**/DLC*/**"
