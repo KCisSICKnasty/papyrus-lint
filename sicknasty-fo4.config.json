@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "repo": "KCisSICKnasty/papyrus-lint",
+  "upstream": "Idrinth/papyrus-lint",
+  "author": "kcissicknasty",
+  "suite": "SICKnasty Suite",
+  "code_style": {
+    "allow_comments": false
+  },
+  "active_mods": [
+    "FCOMiC",
+    "PALADIN",
+    "Radhorses",
+    "Bad Blood",
+    "Cohesion"
+  ],
+  "env_overrides": {
+    "PAPYRUS_COMPILER": "LIBNASTY_PAPYRUS_COMPILER",
+    "SCRIPTS_ROOT": "LIBNASTY_SCRIPTS_ROOT"
+  }
+}
